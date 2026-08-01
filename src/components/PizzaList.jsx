@@ -53,7 +53,7 @@ export default function PizzaList({ onAddToCart }) {
               </div>
 
               {/* Add to Cart Button */}
-              <button style={styles.addBtn} onClick={() => onAddToCart(pizza)}>
+                  <button style={styles.addBtn} onClick={() => onAddToCart(pizza)}>
                 Add to cart +
               </button>
             </div>
